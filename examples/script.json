@@ -1,0 +1,38 @@
+{
+  "title": "Chụp trà đào bằng điện thoại",
+  "language": "vi",
+  "promise": "chụp ly trà đào trong hơn",
+  "beats": [
+    {
+      "kind": "hook",
+      "spoken": "Cùng một ly trà đào, vì sao ảnh bên phải nhìn trong hơn?",
+      "visual": "Hai ảnh đặt cạnh nhau"
+    },
+    {
+      "kind": "plan",
+      "spoken": "Mình sẽ đổi hướng ánh sáng rồi thử lại bằng chính chiếc điện thoại này.",
+      "visual": "Điện thoại giữ trên giá"
+    },
+    {
+      "kind": "body",
+      "spoken": "Đèn phía trước in một vệt trắng ngay giữa ly.",
+      "visual": "Cận vệt phản chiếu"
+    },
+    {
+      "kind": "body",
+      "spoken": "Quay về bàn chụp, hãy xoay chiếc ly để cửa sổ nằm phía sau.",
+      "visual": "Xoay ly về phía cửa sổ"
+    },
+    {
+      "kind": "payoff",
+      "spoken": "Đây là cách mình chụp ly trà đào trong hơn bằng ánh sáng cửa sổ.",
+      "visual": "So sánh hai ảnh trà đào"
+    },
+    {
+      "kind": "close",
+      "spoken": "Thử xoay ly của bạn về phía cửa sổ và so hai ảnh xem sao.",
+      "visual": "Hai ảnh chụp cùng thông số"
+    }
+  ],
+  "claims": []
+}

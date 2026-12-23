@@ -1,0 +1,36 @@
+{
+  "capacity_hours": 5,
+  "buffer": 0.2,
+  "drop_first": [
+    "clip"
+  ],
+  "items": [
+    {
+      "id": "tea",
+      "title": "Ảnh trà đào",
+      "format": "video",
+      "day": "2027-01-05",
+      "primary": true,
+      "promise": "Cách xoay ly để lấy sáng",
+      "status": "draft",
+      "tasks": {
+        "shoot": 1.5,
+        "edit": 1.5
+      }
+    },
+    {
+      "id": "clip",
+      "title": "Tea in window light",
+      "format": "short",
+      "day": "2027-01-07",
+      "promise": "Compare two angles",
+      "status": "draft",
+      "tasks": {
+        "edit": 0.75
+      },
+      "depends_on": [
+        "tea"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ai-media-agent",
+  "version": "0.1.0",
+  "description": "Eleven bilingual skills for planning videos, checking scripts and understanding viewer retention with local Python tools.",
+  "author": { "name": "hoangbacay" },
+  "license": "MIT",
+  "keywords": ["vietnamese", "video", "retention", "subtitles", "creators"]
+}

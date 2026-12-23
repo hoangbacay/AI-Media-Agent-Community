@@ -1,0 +1,16 @@
+{
+  "name": "ai-media-community",
+  "owner": {
+    "name": "hoangbacay"
+  },
+  "plugins": [
+    {
+      "name": "ai-media-agent",
+      "source": "./",
+      "description": "English and Vietnamese creator workflows with 11 skills and local checks."
+    }
+  ],
+  "metadata": {
+    "description": "Vietnamese and English video tools maintained by hoangbacay."
+  }
+}

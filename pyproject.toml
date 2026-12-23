@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-media-agent-community"
+version = "0.1.0"
+description = "Vietnamese and English video planning, transcript and retention checks for creators"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "hoangbacay"}]
+dependencies = []
+
+[project.optional-dependencies]
+image = ["Pillow>=11"]
+dev = ["pytest>=8", "Pillow>=11"]
+
+[project.scripts]
+ama = "ai_media_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_media_agent = ["knowledge/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

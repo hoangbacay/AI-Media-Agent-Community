@@ -1,0 +1,11 @@
+{
+ "checked": "2026-12-13",
+ "note": "Read from the official pages below on the date shown. visible_estimate values are planning advice, not platform rules.",
+ "youtube": {
+  "title": {"max_chars": 100, "forbidden": "<>", "visible_estimate": {"search": 60, "mobile": 40}, "source": "https://developers.google.com/youtube/v3/docs/videos"},
+  "description": {"max_chars": 5000, "forbidden": "<>", "source": "https://developers.google.com/youtube/v3/docs/videos"},
+  "tags": {"max_chars_total": 500, "max_chars_each": 100, "source": "https://developers.google.com/youtube/v3/docs/videos"},
+  "chapters": {"min_count": 3, "min_seconds": 10, "first": 0, "source": "https://support.google.com/youtube/answer/9884579"},
+  "shorts": {"max_seconds": 180, "max_width_over_height": 1.0, "source": "https://support.google.com/youtube/answer/15424877"}
+ }
+}

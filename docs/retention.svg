@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600" role="img" aria-labelledby="head info">
+<title id="head">Audience retention</title>
+<desc id="info">40s – 45s   /   −18 pp. The curve shows when viewers left. Review the footage to find out why.</desc>
+<rect width="1240" height="600" rx="26" fill="#101f32"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#f1f7fb">
+<path fill="#45dfc2" d="M55 40h8v22h-8zm14-10h8v32h-8zm14 6 19 13-19 13z"/>
+<text x="115" y="56" font-size="18" font-weight="bold" text-anchor="start" fill="#46dfc2">AI MEDIA AGENT   /   COMMUNITY</text>
+<text x="1168" y="56" font-size="18" font-weight="normal" text-anchor="end" fill="#b1c3d6">19 samples</text>
+<text x="53" y="129" font-size="42" font-weight="bold" text-anchor="start" fill="#f1f7fb">Audience retention</text>
+<path d="M96 465.00h1072" stroke="#31465a" stroke-width="1.5"/>
+<text x="80" y="471" font-size="16" font-weight="normal" text-anchor="end" fill="#b1c3d6">0%</text>
+<path d="M96 400.50h1072" stroke="#31465a" stroke-width="1.5"/>
+<text x="80" y="406.5" font-size="16" font-weight="normal" text-anchor="end" fill="#b1c3d6">25%</text>
+<path d="M96 336.00h1072" stroke="#31465a" stroke-width="1.5"/>
+<text x="80" y="342" font-size="16" font-weight="normal" text-anchor="end" fill="#b1c3d6">50%</text>
+<path d="M96 271.50h1072" stroke="#31465a" stroke-width="1.5"/>
+<text x="80" y="277.5" font-size="16" font-weight="normal" text-anchor="end" fill="#b1c3d6">75%</text>
+<path d="M96 207.00h1072" stroke="#31465a" stroke-width="1.5"/>
+<text x="80" y="213" font-size="16" font-weight="normal" text-anchor="end" fill="#b1c3d6">100%</text>
+<text x="96" y="502" font-size="17" font-weight="normal" text-anchor="middle" fill="#b1c3d6">0s</text>
+<text x="274.667" y="502" font-size="17" font-weight="normal" text-anchor="middle" fill="#b1c3d6">15s</text>
+<text x="453.333" y="502" font-size="17" font-weight="normal" text-anchor="middle" fill="#b1c3d6">30s</text>
+<text x="632" y="502" font-size="17" font-weight="normal" text-anchor="middle" fill="#b1c3d6">45s</text>
+<text x="810.667" y="502" font-size="17" font-weight="normal" text-anchor="middle" fill="#b1c3d6">60s</text>
+<text x="989.333" y="502" font-size="17" font-weight="normal" text-anchor="middle" fill="#b1c3d6">75s</text>
+<text x="1168" y="502" font-size="17" font-weight="normal" text-anchor="middle" fill="#b1c3d6">90s</text>
+<rect x="572.44" y="194" width="59.56" height="271" rx="3" fill="#feb177" opacity=".13"/>
+<text x="1168" y="99" font-size="18" font-weight="normal" text-anchor="end" fill="#b1c3d6">Largest flagged drop</text>
+<text x="1168" y="140" font-size="27" font-weight="bold" text-anchor="end" fill="#ffb47c">40s – 45s   /   −18 pp</text>
+<polygon points="96.00,465 96.00,207.00 155.56,217.32 215.11,225.06 274.67,232.80 334.22,237.96 393.78,245.70 453.33,253.44 512.89,258.60 572.44,263.76 632.00,310.20 691.56,312.78 751.11,315.36 810.67,305.04 870.22,307.62 929.78,312.78 989.33,315.36 1048.89,317.94 1108.44,323.10 1168.00,328.26 1168.00,465" fill="#48d8c4" opacity=".085"/>
+<polyline points="96.00,207.00 155.56,217.32 215.11,225.06 274.67,232.80 334.22,237.96 393.78,245.70 453.33,253.44 512.89,258.60 572.44,263.76 632.00,310.20 691.56,312.78 751.11,315.36 810.67,305.04 870.22,307.62 929.78,312.78 989.33,315.36 1048.89,317.94 1108.44,323.10 1168.00,328.26" fill="none" stroke="#45dfc2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M572.44 263.76 L632.00 310.20" stroke="#ffb47c" stroke-width="7" stroke-linecap="round"/>
+<circle cx="96.00" cy="207.00" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="155.56" cy="217.32" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="215.11" cy="225.06" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="274.67" cy="232.80" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="334.22" cy="237.96" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="393.78" cy="245.70" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="453.33" cy="253.44" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="512.89" cy="258.60" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="572.44" cy="263.76" r="5" fill="#ffb47c" stroke="#101f32" stroke-width="2"/>
+<circle cx="632.00" cy="310.20" r="5" fill="#ffb47c" stroke="#101f32" stroke-width="2"/>
+<circle cx="691.56" cy="312.78" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="751.11" cy="315.36" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="810.67" cy="305.04" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="870.22" cy="307.62" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="929.78" cy="312.78" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="989.33" cy="315.36" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="1048.89" cy="317.94" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="1108.44" cy="323.10" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<circle cx="1168.00" cy="328.26" r="5" fill="#45dfc2" stroke="#101f32" stroke-width="2"/>
+<path d="M55 530H1185" stroke="#31465a" stroke-width="1.5"/>
+<text x="55" y="572" font-size="19" font-weight="normal" text-anchor="start" fill="#c1d1e0">The curve shows when viewers left. Review the footage to find out why.</text>
+</g></svg>
