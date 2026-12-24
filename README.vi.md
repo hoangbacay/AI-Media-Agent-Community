@@ -32,6 +32,8 @@ Hãy đặt tên mới cho biểu đồ để tránh ghi đè. Lệnh phân tíc
 
 Ở cả đoạn tăng và giảm có mốc giây, `said` hiển thị phụ đề giao với đoạn đó. `caption_coverage_pct` cho biết bao nhiêu phần trăm thời gian có phụ đề, chỉ tính một lần nếu các dòng chồng nhau. Tỷ lệ thấp có thể do khoảng lặng hoặc thiếu phụ đề. Xem `caption_gaps` để tìm mốc bắt đầu và kết thúc từng khoảng không có phụ đề, tính bằng giây.
 
+Nếu mọi dòng liên quan đều có mốc từng từ, `timed_words` liệt kê các từ giao với khoảng đang xét và giữ nguyên thời gian gốc. Danh sách rỗng nghĩa là không có từ nào giao với khoảng này.
+
 ## Dùng 11 kỹ năng với trợ lý AI
 
 | Công việc | Tên kỹ năng |

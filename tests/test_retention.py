@@ -179,3 +179,15 @@ def test_ret_caption_gaps_include_edges_and_nested_cues(write):
     assert result["rises"][0]["caption_gaps"] == [
         {"start": 90, "end": 92}, {"start": 98, "end": 100}, {"start": 115, "end": 120}]
     assert result["drops"][0]["caption_gaps"] == [{"start": 120, "end": 150}]
+
+
+def test_ret_timed_words_are_clipped_to_the_event(write):
+    from ai_media_agent.transcript import Segment, Transcript, Word
+    rows = [(0, 120), (30, 100), (60, 95), (90, 93), (120, 110), (150, 90), (180, 88)]
+    cues = Transcript([Segment(89, 121, "Trước đây sau", (
+        Word(89, 90, "Trước"), Word(91, 92, "đây"), Word(120, 121, "sau"))),
+        Segment(125, 130, "Không có mốc từ")])
+    result = analyse(load_curve(csv(write, rows)), cues)
+    assert result["rises"][0]["timed_words"] == [{"start": 91, "end": 92, "text": "đây"}]
+    assert result["rises"][0]["said"] == "Trước đây sau"
+    assert "timed_words" not in result["drops"][0]

@@ -30,6 +30,8 @@ The chart command needs a new filename. Use `--lang vi` for Vietnamese labels. A
 
 For timed drops and rises, `said` shows the intersecting captions. `caption_coverage_pct` measures how much of the interval has captions, counting overlaps once. Low coverage can mean silence or missing subtitles. Use `caption_gaps` to jump to each uncovered interval in seconds.
 
+When all matching cues have word timestamps, `timed_words` lists just the words overlapping the event with their original times. An empty list means no timed word overlapped.
+
 ## Use the skills
 
 These eleven guides pair local measurements with questions a human editor can investigate.
