@@ -221,9 +221,20 @@ def analyse(curve: Curve, transcript: Transcript | None = None, thresholds: dict
     drops = sorted((e for e in events if e["drop"] > 0), key=lambda e: (-e["drop"], e["start"]))
     rises = [{"start": e["start"], "end": e["end"], "rise": -e["drop"],
               "note": "Rewatching or skipping ahead; these are not new viewers."} for e in events if e["drop"] < 0]
-    for d in drops:
-        if transcript and seconds:
-            d["said"] = transcript.between(d["start"], d["end"]) or None
+    if transcript and seconds:
+        for event in drops + rises:
+            start, end = event["start"], event["end"]
+            event["said"] = transcript.between(start, end) or None
+            # Count each instant once even when two subtitle tracks overlap.
+            cursor, covered = start, 0.0
+            for cue in transcript.segments:
+                if cue.start >= end:
+                    break
+                stop = min(end, cue.end)
+                covered += max(0.0, stop - max(cursor, cue.start))
+                cursor = max(cursor, stop)
+            if end > start:
+                event["caption_coverage_pct"] = round(100 * covered / (end - start), 2)
     if transcript is None:
         warnings.append("No transcript supplied, so findings are not linked to what was said.")
     elif not seconds:

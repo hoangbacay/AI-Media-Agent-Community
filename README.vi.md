@@ -30,6 +30,8 @@ python scripts/ama.py chapters examples/tea.srt --duration 90 --count 4 --plain
 
 Hãy đặt tên mới cho biểu đồ để tránh ghi đè. Lệnh phân tích mặc định trả về JSON. Thêm `--plain` để đọc dạng văn bản hoặc `--help` để xem tùy chọn. [Xem cách chuẩn bị dữ liệu của bạn](docs/RECIPES.md).
 
+Ở cả đoạn tăng và giảm có mốc giây, `said` hiển thị phụ đề giao với đoạn đó. `caption_coverage_pct` cho biết bao nhiêu phần trăm thời gian có phụ đề, chỉ tính một lần nếu các dòng chồng nhau. Tỷ lệ thấp có thể do khoảng lặng hoặc thiếu phụ đề.
+
 ## Dùng 11 kỹ năng với trợ lý AI
 
 | Công việc | Tên kỹ năng |

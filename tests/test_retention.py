@@ -156,3 +156,16 @@ def test_ret13_short_clip_reports_observed_loss_instead_of_extrapolating(write):
     assert "per minute" not in result["priority"]["measurement"]
     assert "seconds" in result["priority"]["measurement"]
     assert 0 < result["middle"]["measured_loss"] < 53
+
+
+def test_ret_rise_caption_coverage_excludes_gaps_and_duplicate_time(write):
+    from ai_media_agent.transcript import Segment, Transcript
+    rows = [(0, 120), (30, 100), (60, 95), (90, 93), (120, 110), (150, 90), (180, 88)]
+    captions = Transcript([Segment(85, 100, "Mở"), Segment(95, 105, "nắp"), Segment(150, 155, "Sau")])
+    result = analyse(load_curve(csv(write, rows)), captions)
+    rise = result["rises"][0]
+    assert rise["said"] == "Mở nắp"
+    assert rise["caption_coverage_pct"] == 50
+    assert result["drops"][0]["said"] is None
+    assert result["drops"][0]["caption_coverage_pct"] == 0
+    assert "said" not in analyse(load_curve(csv(write, rows)))["rises"][0]
