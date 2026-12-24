@@ -28,7 +28,7 @@ python scripts/ama.py chapters examples/tea.srt --duration 90 --count 4 --plain
 
 The chart command needs a new filename. Use `--lang vi` for Vietnamese labels. Analysis commands write JSON to standard output by default. Use `--plain` for text and `--help` for input options. See the [input notes and sample commands](docs/RECIPES.md) before trying your own data.
 
-For timed drops and rises, `said` shows the intersecting captions. `caption_coverage_pct` measures how much of the interval has captions, counting overlaps once. Low coverage can mean silence or missing subtitles.
+For timed drops and rises, `said` shows the intersecting captions. `caption_coverage_pct` measures how much of the interval has captions, counting overlaps once. Low coverage can mean silence or missing subtitles. Use `caption_gaps` to jump to each uncovered interval in seconds.
 
 ## Use the skills
 

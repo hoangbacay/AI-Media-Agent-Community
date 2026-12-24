@@ -169,3 +169,13 @@ def test_ret_rise_caption_coverage_excludes_gaps_and_duplicate_time(write):
     assert result["drops"][0]["said"] is None
     assert result["drops"][0]["caption_coverage_pct"] == 0
     assert "said" not in analyse(load_curve(csv(write, rows)))["rises"][0]
+
+
+def test_ret_caption_gaps_include_edges_and_nested_cues(write):
+    from ai_media_agent.transcript import Segment, Transcript
+    rows = [(0, 120), (30, 100), (60, 95), (90, 93), (120, 110), (150, 90), (180, 88)]
+    captions = Transcript([Segment(92, 98, "A"), Segment(93, 95, "B"), Segment(100, 115, "C")])
+    result = analyse(load_curve(csv(write, rows)), captions)
+    assert result["rises"][0]["caption_gaps"] == [
+        {"start": 90, "end": 92}, {"start": 98, "end": 100}, {"start": 115, "end": 120}]
+    assert result["drops"][0]["caption_gaps"] == [{"start": 120, "end": 150}]

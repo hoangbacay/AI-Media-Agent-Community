@@ -227,12 +227,18 @@ def analyse(curve: Curve, transcript: Transcript | None = None, thresholds: dict
             event["said"] = transcript.between(start, end) or None
             # Count each instant once even when two subtitle tracks overlap.
             cursor, covered = start, 0.0
+            gaps = []
             for cue in transcript.segments:
                 if cue.start >= end:
                     break
+                if cue.start > cursor:
+                    gaps.append({"start": cursor, "end": cue.start})
                 stop = min(end, cue.end)
                 covered += max(0.0, stop - max(cursor, cue.start))
                 cursor = max(cursor, stop)
+            if cursor < end:
+                gaps.append({"start": cursor, "end": end})
+            event["caption_gaps"] = gaps
             if end > start:
                 event["caption_coverage_pct"] = round(100 * covered / (end - start), 2)
     if transcript is None:
